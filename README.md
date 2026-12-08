@@ -1,3 +1,7 @@
+# Deprecated
+
+This repo was replaced by [bib-service-v2](https://github.com/NYPL/bib-service-v2)
+
 # NYPL Bib Service
 
 [![Build Status](https://travis-ci.org/NYPL-discovery/bibservice.svg?branch=master)](https://travis-ci.org/NYPL-discovery/bibservice)
